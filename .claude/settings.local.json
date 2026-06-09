@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ddswhs-tutoring-26s.laxogud.workers.dev)",
+      "Bash(curl -s \"https://ddswhs-tutoring-26s.laxogud.workers.dev/\")",
+      "Bash(python3 *)"
+    ]
+  }
+}
